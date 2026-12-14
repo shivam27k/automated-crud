@@ -253,3 +253,9 @@ It does not yet include:
 - soft delete
 - Prisma or SQL support
 - declarative action generation
+
+## Hire me
+
+I'm Shivam Kumar, a full-stack engineer working in Node.js, NestJS, React, TypeScript and AWS. I build web apps, APIs and backends for startups, and I'm open to contract work and full-time remote roles.
+
+Email: shivam@shivamcodes.com | GitHub: https://github.com/shivam27k

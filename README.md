@@ -81,3 +81,7 @@ The goal is separate installable packages so users only install the adapter they
 ## Repository Goal
 
 This repo is building toward a family of packages where developers can avoid repetitive CRUD setup while still keeping escape hatches for real-world business logic.
+
+## Hire me
+
+Built by Shivam Kumar, a full-stack engineer open to contract work and full-time remote roles. Details are in the [Hire me section](packages/mongoose/README.md#hire-me).
